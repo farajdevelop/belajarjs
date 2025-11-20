@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="itung">
+<p> <H3>Masukin Tahun Lahir Kamu</H3></p>
+<input type="number" id="tahunLahir" placeholder=" Contoh; 2000">
+<button onclick="hitungUmur()">Hitung Umur</button>
+
+<p id="hasil"></p></div>
+
+
+
+<script>
+function hitungUmur() {
+    let tahunLahir = document.getElementById("tahunLahir").value;
+    let tahunSekarang = new Date().getFullYear();
+
+    if (tahunLahir === "") {
+        document.getElementById("hasil").innerText = "Tahun lahir tidak boleh kosong.";
+        return;
+    }
+
+    // Cek jika tahun lahir lebih besar dari tahun sekarang
+    if (tahunLahir > tahunSekarang) {
+        document.getElementById("hasil").innerText = "Error: tahun lahir tidak boleh lebih besar dari tahun sekarang!";
+        return;
+    }
+
+    let umur = tahunSekarang - tahunLahir;
+    document.getElementById("hasil").innerText = "Umur kamu adalah: " + umur + " tahun";
+}
+</script>
+
+</body>
+</html>

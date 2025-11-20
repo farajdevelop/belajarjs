@@ -1,0 +1,15 @@
+body {
+    background-image: url(foto.jpg);
+    background-size: cover;
+
+
+    color: white;
+}
+
+.itung{
+    border: 1px solid;
+    border-color: white;
+    padding: 200px;
+    margin: 10px;
+    text-align: center;
+}
